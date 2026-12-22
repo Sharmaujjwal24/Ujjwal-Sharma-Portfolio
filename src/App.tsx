@@ -502,59 +502,103 @@ function App() {
               <div className="grid lg:grid-cols-[1.05fr_.95fr]">
                 <div className="relative min-h-[300px] overflow-hidden bg-slate-950 p-6 sm:p-8 lg:min-h-[460px]">
                   <div className="absolute right-[-4rem] top-[-5rem] h-52 w-52 rounded-full bg-blue-500/25 blur-3xl" />
-                  <div className="relative h-full min-h-[250px] overflow-hidden rounded-xl border border-white/10 bg-[#f7f9fc] shadow-2xl sm:min-h-[320px] lg:min-h-[396px]">
-                    <div className="h-12 bg-gradient-to-r from-[#b8a4d3] via-[#dda4c3] to-[#82b9c6] px-4">
-                      <div className="flex h-full items-center justify-between">
-                        <div className="flex items-center gap-2 text-sm font-bold text-slate-800">
-                          <span className="text-lg">🐾</span>
-                          PetCare
-                        </div>
-                        <div className="flex items-center gap-3 text-[9px] font-semibold text-slate-700">
-                          <span>Dashboard</span>
-                          <span className="rounded-md bg-white/80 px-2 py-1.5 text-slate-700">Add Pet</span>
-                        </div>
+                  <div className="relative flex h-full min-h-[250px] overflow-hidden rounded-xl border border-white/10 bg-[#f3f5f9] shadow-2xl sm:min-h-[320px] lg:min-h-[396px]">
+                    <aside className="flex w-[30%] min-w-[100px] flex-col bg-[#111827] px-3 py-4 text-white sm:px-4">
+                      <div className="flex items-center gap-2 text-[10px] font-bold sm:text-sm">
+                        <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-indigo-500 text-xs">P</span>
+                        <span className="truncate">PetCare</span>
                       </div>
-                    </div>
-                    <div className="p-4 sm:p-5">
-                      <p className="text-[9px] font-bold uppercase tracking-[0.16em] text-slate-500">Care overview</p>
-                      <h4 className="mt-1 text-lg font-bold tracking-tight text-slate-800 sm:text-xl">
-                        Good to see you, sheru_1!
-                      </h4>
-                      <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
+                      <div className="mt-6 grid gap-2 text-[8px] font-semibold sm:text-[10px]">
                         {[
-                          ['🐾', 'Total Pets', '2'],
-                          ['📅', 'Upcoming', '3'],
-                          ['✅', 'Approved', '2'],
-                        ].map(([icon, label, value]) => (
+                          ['D', 'Dashboard'],
+                          ['P', 'My pets'],
+                          ['A', 'Appointments'],
+                          ['+', 'Add pet'],
+                        ].map(([icon, label], index) => (
                           <div
                             key={label}
-                            className="rounded-xl bg-gradient-to-br from-[#d96d9b] via-[#d9a0b3] to-[#55c4bd] p-3 text-slate-950 shadow-sm sm:p-4"
+                            className={`flex items-center gap-2 rounded-lg px-2 py-2 ${
+                              index === 0 ? 'bg-[#26334f] text-white' : 'text-slate-300'
+                            }`}
                           >
-                            <p className="text-[9px] font-bold sm:text-xs">
-                              <span className="mr-1">{icon}</span>
-                              {label}
-                            </p>
-                            <p className="mt-3 text-xl font-bold text-slate-900 sm:text-2xl">{value}</p>
+                            <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md border border-white/10 text-[8px]">{icon}</span>
+                            <span className="truncate">{label}</span>
                           </div>
                         ))}
                       </div>
-                      <div className="mt-3 grid grid-cols-[1fr_.9fr] gap-3">
-                        <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-sm">
-                          <div className="flex items-center justify-between">
-                            <p className="text-[11px] font-bold text-slate-800">🐶 Your Pets</p>
-                            <span className="rounded-md bg-[#ed6c82] px-2 py-1 text-[8px] font-bold text-white">+ Add Pet</span>
-                          </div>
-                          <div className="mt-3 space-y-2">
-                            <div className="h-2 rounded-full bg-slate-100" />
-                            <div className="h-2 w-3/4 rounded-full bg-slate-100" />
-                          </div>
+                      <div className="mt-auto border-t border-white/10 pt-3">
+                        <div className="flex items-center gap-2">
+                          <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-slate-700 text-[9px]">S</span>
+                          <span className="truncate text-[8px] font-semibold sm:text-[10px]">sheru_1</span>
                         </div>
-                        <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-sm">
-                          <p className="text-[11px] font-bold text-slate-800">📅 Appointments</p>
-                          <div className="mt-3 space-y-2">
-                            <div className="h-2 rounded-full bg-slate-100" />
-                            <div className="h-2 w-2/3 rounded-full bg-slate-100" />
+                        <p className="ml-8 mt-0.5 text-[7px] text-slate-400 sm:text-[9px]">Pet owner</p>
+                      </div>
+                    </aside>
+                    <div className="min-w-0 flex-1 p-3 sm:p-4">
+                      <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                        <p className="text-[10px] font-semibold text-slate-800 sm:text-xs">Overview</p>
+                        <span className="grid h-6 w-6 place-items-center rounded-lg bg-indigo-50 text-[9px] font-bold text-indigo-600">S</span>
+                      </div>
+                      <div className="py-3">
+                        <p className="text-[7px] font-bold uppercase tracking-[0.16em] text-indigo-500 sm:text-[9px]">Monday overview</p>
+                        <h4 className="mt-1 truncate text-sm font-bold tracking-tight text-slate-900 sm:text-lg">
+                          Welcome back, sheru_1
+                        </h4>
+                        <p className="mt-1 truncate text-[8px] text-slate-500 sm:text-[10px]">
+                          Here is what is happening with your pets today.
+                        </p>
+                      </div>
+                      <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
+                        {[
+                          ['Registered pets', '2', 'P'],
+                          ['Upcoming visits', '1', 'A'],
+                          ['Approved visits', '1', '✓'],
+                        ].map(([label, value, icon]) => (
+                          <div key={label} className="rounded-lg border border-slate-100 bg-white p-2 shadow-sm sm:p-2.5">
+                            <div className="flex items-center justify-between gap-1">
+                              <p className="truncate text-[7px] font-medium text-slate-500 sm:text-[9px]">{label}</p>
+                              <span className="grid h-4 w-4 shrink-0 place-items-center rounded bg-indigo-50 text-[7px] text-indigo-600">{icon}</span>
+                            </div>
+                            <p className="mt-1 text-sm font-bold text-slate-900 sm:text-lg">{value}</p>
                           </div>
+                        ))}
+                      </div>
+                      <div className="mt-2 grid grid-cols-2 gap-2">
+                        <div className="min-w-0 rounded-lg border border-slate-100 bg-white p-2 shadow-sm sm:p-2.5">
+                          <div className="flex items-center justify-between gap-1">
+                            <p className="text-[8px] font-bold text-slate-800 sm:text-[10px]">My pets</p>
+                            <span className="text-[7px] text-indigo-500 sm:text-[9px]">View all</span>
+                          </div>
+                          {[
+                            ['D', 'Bruno', 'Golden Retriever · Dog'],
+                            ['C', 'Milo', 'British Shorthair · Cat'],
+                          ].map(([icon, name, detail]) => (
+                            <div key={name} className="mt-2 flex min-w-0 items-center gap-1.5 border-t border-slate-100 pt-2">
+                              <span className="grid h-5 w-5 shrink-0 place-items-center rounded-md bg-indigo-50 text-[8px] text-indigo-600">{icon}</span>
+                              <div className="min-w-0">
+                                <p className="text-[8px] font-semibold text-slate-800 sm:text-[9px]">{name}</p>
+                                <p className="truncate text-[6px] text-slate-500 sm:text-[8px]">{detail}</p>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                        <div className="min-w-0 rounded-lg border border-slate-100 bg-white p-2 shadow-sm sm:p-2.5">
+                          <div className="flex items-center justify-between gap-1">
+                            <p className="text-[8px] font-bold text-slate-800 sm:text-[10px]">Upcoming care</p>
+                            <span className="text-[7px] text-indigo-500 sm:text-[9px]">Schedule</span>
+                          </div>
+                          {[
+                            ['28 DEC', 'Bruno', 'Annual wellness exam', 'pending'],
+                            ['5 JAN', 'Milo', 'Dental cleaning', 'approved'],
+                          ].map(([date, name, visit, status]) => (
+                            <div key={date} className="mt-2 flex min-w-0 items-center gap-1.5 border-t border-slate-100 pt-2">
+                              <span className="shrink-0 rounded bg-indigo-50 px-1 py-1 text-[6px] font-bold text-indigo-600 sm:text-[7px]">{date}</span>
+                              <div className="min-w-0">
+                                <p className="text-[8px] font-semibold text-slate-800 sm:text-[9px]">{name}</p>
+                                <p className="truncate text-[6px] text-slate-500 sm:text-[8px]">{visit} · {status}</p>
+                              </div>
+                            </div>
+                          ))}
                         </div>
                       </div>
                     </div>
