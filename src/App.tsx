@@ -30,6 +30,9 @@ import {
   SiExpress,
   SiMongodb,
   SiGit,
+  SiMysql,
+  SiC,
+  SiCplusplus,
 } from 'react-icons/si'
 
 const profilePhoto =
@@ -68,6 +71,7 @@ const skillGroups = [
       [SiExpress, 'Express.js'],
       [SiMongodb, 'MongoDB'],
       [SiSqlite, 'SQLite'],
+      [SiMysql, 'MySQL'],
     ],
   },
   {
@@ -75,6 +79,8 @@ const skillGroups = [
     skills: [
       [SiGit, 'Git / GitHub'],
       [SiFramer, 'Framer Motion'],
+      [SiC, 'C'],
+      [SiCplusplus, 'C++'],
       [FiBriefcase, 'MS Office'],
       [FiBriefcase, 'Documentation'],
       [FiBriefcase, 'Record keeping'],
@@ -224,7 +230,7 @@ function App() {
                 Open to internships and junior roles
               </div>
               <p className="mb-4 text-sm font-bold uppercase tracking-[0.22em] text-slate-500 dark:text-slate-400">
-                B.Tech AI &amp; Data Science Student
+                B.Tech CSE &middot; AI &amp; Data Science
               </p>
               <h1 className="max-w-3xl text-5xl font-bold leading-[1.05] tracking-tight text-slate-950 sm:text-6xl lg:text-[4.8rem] dark:text-white">
                 Ujjwal Sharma
@@ -233,9 +239,9 @@ function App() {
                 Python Web Developer building practical, user-focused software.
               </p>
               <p className="mt-5 max-w-xl leading-7 text-slate-600 dark:text-slate-400">
-                Motivated B.Tech CSE (AI &amp; Data Science) student focused on Python web
-                development, practical full-stack applications, and clear administrative support.
-                Strong in communication, documentation, teamwork, and problem-solving.
+                Computer Science and Engineering student specializing in Artificial Intelligence
+                and Data Science. Experienced in Python, web development, Git, database tools,
+                student support, and hostel administration.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <button
@@ -264,7 +270,7 @@ function App() {
                   <FiGithub size={21} />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/ujjwal-sharma-846210321/"
+                  href="https://www.linkedin.com/in/sharma-ujjwal24/"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
@@ -282,7 +288,7 @@ function App() {
               </div>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-500 dark:text-slate-400">
                 <span className="inline-flex items-center gap-2">
-                  <FiMapPin /> Chhapra, Saran, Bihar
+                  <FiMapPin /> Vadodara, Gujarat
                 </span>
                 <a href="tel:+919939991721" className="inline-flex items-center gap-2 hover:text-blue-600">
                   <FiPhone /> +91 99399 91721
@@ -317,23 +323,23 @@ function App() {
               <SectionHeading
                 eyebrow="About"
                 title="Organized, curious, and ready to contribute."
-                copy="Motivated B.Tech CSE (AI & Data Science) student seeking opportunities to apply technical, coordination, and communication skills in a practical environment."
+                copy="Computer Science and Engineering student specializing in Artificial Intelligence and Data Science, with hands-on experience in practical web development and student support."
               />
               <motion.div {...fadeUp} className="grid gap-8 sm:grid-cols-2">
                 <div className="border-l-2 border-blue-600 pl-5">
                   <FiUser className="mb-4 text-blue-600 dark:text-sky-400" size={22} />
                   <h3 className="font-semibold text-slate-950 dark:text-white">Academic focus</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    3rd-year B.Tech CSE student specializing in Artificial Intelligence &amp;
-                    Data Science at Parul University, 5th semester.
+                    B.Tech CSE student specializing in Artificial Intelligence and Data Science
+                    at Parul University.
                   </p>
                 </div>
                 <div className="border-l-2 border-slate-300 pl-5 dark:border-white/15">
                   <FiBriefcase className="mb-4 text-slate-500 dark:text-slate-400" size={22} />
                   <h3 className="font-semibold text-slate-950 dark:text-white">Professional approach</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Experienced in class coordination, official communication, event support,
-                    documentation, record-keeping, and accurate follow-through.
+                    Experienced in responding to student concerns, coordinating with hostel
+                    management, tracking attendance, and supporting day-to-day operations.
                   </p>
                 </div>
               </motion.div>
@@ -387,9 +393,9 @@ function App() {
             >
               <div>
                 <p className="text-sm font-bold uppercase tracking-[0.16em] text-blue-600 dark:text-sky-400">
-                  3rd Year
+                  2024–2028
                 </p>
-                <p className="mt-3 text-sm text-slate-500">5th Semester</p>
+                <p className="mt-3 text-sm text-slate-500">Expected graduation</p>
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-slate-950 dark:text-white">
@@ -401,6 +407,14 @@ function App() {
                 <p className="mt-3 text-sm text-slate-500">
                   Parul University, Waghodia, Vadodara
                 </p>
+                <div className="mt-5 border-t border-slate-200 pt-5 dark:border-white/8">
+                  <p className="font-semibold text-slate-950 dark:text-white">
+                    Class XII — Physics, Chemistry and Mathematics
+                  </p>
+                  <p className="mt-2 text-sm text-slate-500">
+                    Ayati Junior College · 2022–2024
+                  </p>
+                </div>
               </div>
             </motion.article>
           </div>
@@ -410,52 +424,37 @@ function App() {
           <div className="mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
             <SectionHeading
               eyebrow="Experience"
-              title="Leadership and coordination"
-              copy="Experience coordinating students, faculty communication, events, documentation, and campus activities."
+              title="Student support and operations"
+              copy="Hands-on experience supporting students, hostel administration, attendance records, and day-to-day operations."
             />
-            <div className="grid gap-5 lg:grid-cols-2">
-              {[
-                {
-                  role: 'Class Representative',
-                  place: 'Parul University',
-                  items: [
-                    'Liaison between faculty and students',
-                    'Relayed official communication',
-                    'Maintained class records and attendance coordination',
-                    'Managed scheduling and follow-ups',
-                  ],
-                },
-                {
-                  role: 'Volunteer, Alumni Meet',
-                  place: 'Parul University',
-                  items: [
-                    'Supported planning and on-ground coordination',
-                    'Managed guest and event support',
-                    'Handled documentation and logistics',
-                    'Maintained correspondence and records',
-                  ],
-                },
-              ].map((item) => (
-                <motion.article
-                  key={item.role}
-                  {...fadeUp}
-                  className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/8 dark:bg-[#0d1424]"
-                >
-                  <p className="text-sm font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-sky-400">
-                    {item.place}
-                  </p>
-                  <h3 className="mt-3 text-xl font-semibold text-slate-950 dark:text-white">{item.role}</h3>
-                  <ul className="mt-5 grid gap-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    {item.items.map((point) => (
-                      <li key={point} className="flex gap-3">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
-                </motion.article>
-              ))}
-            </div>
+            <motion.article
+              {...fadeUp}
+              className="grid gap-6 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 lg:grid-cols-[220px_1fr] dark:border-white/8 dark:bg-[#0d1424]"
+            >
+              <div>
+                <p className="font-semibold text-slate-950 dark:text-white">Hostel Assistant</p>
+                <p className="mt-2 text-sm text-slate-500">Stipend-Based</p>
+                <p className="mt-1 text-sm text-slate-500">August 2025 – Present</p>
+              </div>
+              <div>
+                <p className="text-sm font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-sky-400">
+                  Parul University, Vadodara
+                </p>
+                <ul className="mt-4 grid gap-3 text-sm leading-6 text-slate-600 sm:grid-cols-2 dark:text-slate-400">
+                  {[
+                    'Assist students with hostel-related queries and daily concerns.',
+                    'Support hostel administration and coordinate with the management team.',
+                    'Address student complaints and help track their progress.',
+                    'Support attendance tracking and student coordination.',
+                  ].map((point) => (
+                    <li key={point} className="flex gap-3">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </motion.article>
           </div>
         </section>
 
@@ -464,10 +463,19 @@ function App() {
             <SectionHeading
               eyebrow="Certifications"
               title="Continuous skill development"
-              copy="Training across web development, security fundamentals, and full-stack application development."
+              copy="Verified learning and competitions completed across technology, development, and emerging AI skills."
             />
-            <motion.div {...fadeUp} className="grid gap-4 sm:grid-cols-3">
-              {['Web Development', 'Ethical Hacking', 'Full Stack Development'].map((certificate) => (
+            <motion.div {...fadeUp} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                ['Google Gemini Certification for Students (K12)', 'Google for Education · December 2025'],
+                ['Web Development Course', 'MyCaptain · February 2025 Batch'],
+                ['Full Stack Development', 'Completed 8-week program · January 2026'],
+                ['Ethical Hacking', 'Completed · March 2025'],
+                ['Generative AI', 'Completed · February 2026'],
+                ['Python Programming', 'Completed · August 2026'],
+                ['C Programming', 'Completed · November 2026'],
+                ['Android App Development', 'Ongoing · December 2026'],
+              ].map(([certificate, detail]) => (
                 <div
                   key={certificate}
                   className="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm dark:border-white/8 dark:bg-white/[0.025]"
@@ -476,18 +484,8 @@ function App() {
                     ✓
                   </div>
                   <h3 className="mt-4 font-semibold text-slate-950 dark:text-white">{certificate}</h3>
+                  <p className="mt-2 text-xs leading-5 text-slate-500 dark:text-slate-400">{detail}</p>
                 </div>
-              ))}
-            </motion.div>
-            <motion.div {...fadeUp} className="mt-8 flex flex-wrap items-center gap-3">
-              <span className="mr-2 text-sm font-semibold text-slate-600 dark:text-slate-300">Languages:</span>
-              {['Hindi', 'English', 'Bhojpuri', 'Telugu'].map((language) => (
-                <span
-                  key={language}
-                  className="rounded-full border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:text-slate-300"
-                >
-                  {language}
-                </span>
               ))}
             </motion.div>
           </div>
@@ -646,7 +644,7 @@ function App() {
                   <FiMail /> Sharmaujjwal2027@gmail.com
                 </a>
                 <div className="mt-5 flex flex-wrap justify-center gap-5 text-xs font-medium text-slate-400">
-                  <span className="inline-flex items-center gap-2"><FiMapPin /> Chhapra, Bihar</span>
+                  <span className="inline-flex items-center gap-2"><FiMapPin /> Vadodara, Gujarat</span>
                   <a href="tel:+919939991721" className="inline-flex items-center gap-2 hover:text-white">
                     <FiPhone /> +91 99399 91721
                   </a>
@@ -670,7 +668,7 @@ function App() {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/ujjwal-sharma-846210321/"
+              href="https://www.linkedin.com/in/sharma-ujjwal24/"
               target="_blank"
               rel="noreferrer"
               className="hover:text-slate-950 dark:hover:text-white"
