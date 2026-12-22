@@ -8,7 +8,9 @@ import {
   FiLinkedin,
   FiMail,
   FiMenu,
+  FiMapPin,
   FiMoon,
+  FiPhone,
   FiSun,
   FiUser,
   FiX,
@@ -38,7 +40,9 @@ const resumeUrl =
 const navItems = [
   ['About', 'about'],
   ['Skills', 'skills'],
+  ['Education', 'education'],
   ['Experience', 'experience'],
+  ['Certifications', 'certifications'],
   ['Project', 'projects'],
   ['Contact', 'contact'],
 ] as const
@@ -67,10 +71,14 @@ const skillGroups = [
     ],
   },
   {
-    title: 'Tools & workflow',
+    title: 'Professional toolkit',
     skills: [
       [SiGit, 'Git / GitHub'],
       [SiFramer, 'Framer Motion'],
+      [FiBriefcase, 'MS Office'],
+      [FiBriefcase, 'Documentation'],
+      [FiBriefcase, 'Record keeping'],
+      [FiBriefcase, 'Team coordination'],
     ],
   },
 ]
@@ -225,8 +233,9 @@ function App() {
                 Python Web Developer building practical, user-focused software.
               </p>
               <p className="mt-5 max-w-xl leading-7 text-slate-600 dark:text-slate-400">
-                Interested in AI-driven solutions, full-stack development, and system design.
-                Skilled in problem-solving, technical support, and turning ideas into working applications.
+                Motivated B.Tech CSE (AI &amp; Data Science) student focused on Python web
+                development, practical full-stack applications, and clear administrative support.
+                Strong in communication, documentation, teamwork, and problem-solving.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <button
@@ -255,7 +264,7 @@ function App() {
                   <FiGithub size={21} />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/sharma-ujjwal24/"
+                  href="https://www.linkedin.com/in/ujjwal-sharma-846210321/"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
@@ -269,6 +278,14 @@ function App() {
                   className="transition hover:text-blue-600"
                 >
                   <FiMail size={21} />
+                </a>
+              </div>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+                <span className="inline-flex items-center gap-2">
+                  <FiMapPin /> Chhapra, Saran, Bihar
+                </span>
+                <a href="tel:+919939991721" className="inline-flex items-center gap-2 hover:text-blue-600">
+                  <FiPhone /> +91 99399 91721
                 </a>
               </div>
             </motion.div>
@@ -297,22 +314,26 @@ function App() {
         <section id="about" className="border-y border-slate-200/80 py-20 dark:border-white/8">
           <div className="mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
             <div className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
-              <SectionHeading eyebrow="About" title="Curious by nature. Practical by approach." />
+              <SectionHeading
+                eyebrow="About"
+                title="Organized, curious, and ready to contribute."
+                copy="Motivated B.Tech CSE (AI & Data Science) student seeking opportunities to apply technical, coordination, and communication skills in a practical environment."
+              />
               <motion.div {...fadeUp} className="grid gap-8 sm:grid-cols-2">
                 <div className="border-l-2 border-blue-600 pl-5">
                   <FiUser className="mb-4 text-blue-600 dark:text-sky-400" size={22} />
                   <h3 className="font-semibold text-slate-950 dark:text-white">Academic focus</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    B.Tech student specializing in Artificial Intelligence &amp; Data Science at
-                    Parul University.
+                    3rd-year B.Tech CSE student specializing in Artificial Intelligence &amp;
+                    Data Science at Parul University, 5th semester.
                   </p>
                 </div>
                 <div className="border-l-2 border-slate-300 pl-5 dark:border-white/15">
                   <FiBriefcase className="mb-4 text-slate-500 dark:text-slate-400" size={22} />
                   <h3 className="font-semibold text-slate-950 dark:text-white">Professional approach</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    Comfortable with software assistance, technical troubleshooting, user guidance,
-                    and clear communication.
+                    Experienced in class coordination, official communication, event support,
+                    documentation, record-keeping, and accurate follow-through.
                   </p>
                 </div>
               </motion.div>
@@ -353,44 +374,122 @@ function App() {
           </div>
         </section>
 
-        <section id="experience" className="border-y border-slate-200/80 bg-white/50 py-20 sm:py-24 dark:border-white/8 dark:bg-white/[0.015]">
+        <section id="education" className="border-y border-slate-200/80 py-20 sm:py-24 dark:border-white/8">
           <div className="mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
             <SectionHeading
-              eyebrow="Experience"
-              title="Software facilitation"
-              copy="A practical foundation in user support, troubleshooting, and clear technical communication."
+              eyebrow="Education"
+              title="Building an AI-focused foundation"
+              copy="Academic training in computer science, artificial intelligence, and data science."
             />
             <motion.article
               {...fadeUp}
               className="grid gap-6 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 lg:grid-cols-[220px_1fr] dark:border-white/8 dark:bg-[#0d1424]"
             >
               <div>
-                <p className="font-semibold text-slate-950 dark:text-white">Software Facilitator</p>
-                <p className="mt-2 text-sm text-slate-500">Organization: TBD</p>
-                <p className="mt-1 text-sm text-slate-500">Duration: TBD</p>
+                <p className="text-sm font-bold uppercase tracking-[0.16em] text-blue-600 dark:text-sky-400">
+                  3rd Year
+                </p>
+                <p className="mt-3 text-sm text-slate-500">5th Semester</p>
               </div>
               <div>
-                <h3 className="sr-only">Responsibilities</h3>
-                <ul className="grid gap-3 text-sm leading-6 text-slate-600 sm:grid-cols-2 dark:text-slate-400">
-                  <li className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                    Assisted users with software applications
-                  </li>
-                  <li className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                    Provided technical support and guidance
-                  </li>
-                  <li className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                    Troubleshot basic software issues
-                  </li>
-                  <li className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                    Explained system features and processes
-                  </li>
-                </ul>
+                <h3 className="text-xl font-semibold text-slate-950 dark:text-white">
+                  B.Tech, Computer Science &amp; Engineering
+                </h3>
+                <p className="mt-2 font-medium text-slate-700 dark:text-slate-300">
+                  Artificial Intelligence &amp; Data Science
+                </p>
+                <p className="mt-3 text-sm text-slate-500">
+                  Parul University, Waghodia, Vadodara
+                </p>
               </div>
             </motion.article>
+          </div>
+        </section>
+
+        <section id="experience" className="border-y border-slate-200/80 bg-white/50 py-20 sm:py-24 dark:border-white/8 dark:bg-white/[0.015]">
+          <div className="mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
+            <SectionHeading
+              eyebrow="Experience"
+              title="Leadership and coordination"
+              copy="Experience coordinating students, faculty communication, events, documentation, and campus activities."
+            />
+            <div className="grid gap-5 lg:grid-cols-2">
+              {[
+                {
+                  role: 'Class Representative',
+                  place: 'Parul University',
+                  items: [
+                    'Liaison between faculty and students',
+                    'Relayed official communication',
+                    'Maintained class records and attendance coordination',
+                    'Managed scheduling and follow-ups',
+                  ],
+                },
+                {
+                  role: 'Volunteer, Alumni Meet',
+                  place: 'Parul University',
+                  items: [
+                    'Supported planning and on-ground coordination',
+                    'Managed guest and event support',
+                    'Handled documentation and logistics',
+                    'Maintained correspondence and records',
+                  ],
+                },
+              ].map((item) => (
+                <motion.article
+                  key={item.role}
+                  {...fadeUp}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/8 dark:bg-[#0d1424]"
+                >
+                  <p className="text-sm font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-sky-400">
+                    {item.place}
+                  </p>
+                  <h3 className="mt-3 text-xl font-semibold text-slate-950 dark:text-white">{item.role}</h3>
+                  <ul className="mt-5 grid gap-3 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                    {item.items.map((point) => (
+                      <li key={point} className="flex gap-3">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </motion.article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="certifications" className="py-20 sm:py-24">
+          <div className="mx-auto max-w-6xl px-5 sm:px-7 lg:px-8">
+            <SectionHeading
+              eyebrow="Certifications"
+              title="Continuous skill development"
+              copy="Training across web development, security fundamentals, and full-stack application development."
+            />
+            <motion.div {...fadeUp} className="grid gap-4 sm:grid-cols-3">
+              {['Web Development', 'Ethical Hacking', 'Full Stack Development'].map((certificate) => (
+                <div
+                  key={certificate}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm dark:border-white/8 dark:bg-white/[0.025]"
+                >
+                  <div className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-blue-50 text-xl text-blue-600 dark:bg-sky-400/10 dark:text-sky-400">
+                    ✓
+                  </div>
+                  <h3 className="mt-4 font-semibold text-slate-950 dark:text-white">{certificate}</h3>
+                </div>
+              ))}
+            </motion.div>
+            <motion.div {...fadeUp} className="mt-8 flex flex-wrap items-center gap-3">
+              <span className="mr-2 text-sm font-semibold text-slate-600 dark:text-slate-300">Languages:</span>
+              {['Hindi', 'English', 'Bhojpuri', 'Telugu'].map((language) => (
+                <span
+                  key={language}
+                  className="rounded-full border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-white/10 dark:text-slate-300"
+                >
+                  {language}
+                </span>
+              ))}
+            </motion.div>
           </div>
         </section>
 
@@ -546,6 +645,12 @@ function App() {
                 >
                   <FiMail /> Sharmaujjwal2027@gmail.com
                 </a>
+                <div className="mt-5 flex flex-wrap justify-center gap-5 text-xs font-medium text-slate-400">
+                  <span className="inline-flex items-center gap-2"><FiMapPin /> Chhapra, Bihar</span>
+                  <a href="tel:+919939991721" className="inline-flex items-center gap-2 hover:text-white">
+                    <FiPhone /> +91 99399 91721
+                  </a>
+                </div>
               </div>
             </motion.div>
           </div>
@@ -565,7 +670,7 @@ function App() {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/sharma-ujjwal24/"
+              href="https://www.linkedin.com/in/ujjwal-sharma-846210321/"
               target="_blank"
               rel="noreferrer"
               className="hover:text-slate-950 dark:hover:text-white"
