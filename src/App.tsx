@@ -562,17 +562,18 @@ function App() {
                 </div>
                 <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-10">
                   <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-blue-600 dark:text-sky-400">
-                    Full-stack web application
+                    Responsive static web app
                   </p>
                   <h3 className="text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
                     Pet Care Management System
                   </h3>
                   <p className="mt-4 leading-7 text-slate-600 dark:text-slate-400">
-                    A web-based platform for managing pet records, user registration, login
-                    authentication, appointment booking, and administrative activities.
+                    A responsive pet-care app for demo sign-in, owner profiles, pet records, and
+                    appointment tracking. User data is stored in the browser, so this is a
+                    front-end prototype rather than a secure, shared service.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-2">
-                    {['Python', 'Flask', 'SQLite', 'HTML', 'CSS', 'JavaScript'].map((tech) => (
+                    {['HTML', 'CSS', 'JavaScript', 'localStorage'].map((tech) => (
                       <span
                         key={tech}
                         className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 dark:border-white/8 dark:bg-white/5 dark:text-slate-300"
@@ -583,10 +584,10 @@ function App() {
                   </div>
                   <div className="mt-7 grid grid-cols-2 gap-3 text-sm text-slate-600 dark:text-slate-400">
                     {[
-                      'User registration & login',
-                      'Pet profile management',
-                      'Appointment booking',
-                      'Admin dashboard',
+                      'Registration & demo sign-in',
+                      'Owner profile management',
+                      'Pet and appointment tracking',
+                      'Data saved in browser storage',
                     ].map((feature) => (
                       <div key={feature} className="flex gap-2">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
