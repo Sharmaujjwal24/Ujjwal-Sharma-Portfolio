@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import {
   FiArrowUpRight,
   FiBriefcase,
+  FiCode,
   FiDownload,
   FiGithub,
   FiLinkedin,
@@ -72,6 +73,7 @@ const skillGroups = [
       [SiMongodb, 'MongoDB'],
       [SiSqlite, 'SQLite'],
       [SiMysql, 'MySQL'],
+      [FiCode, 'Java'],
     ],
   },
   {
@@ -444,7 +446,7 @@ function App() {
                   {[
                     'Assist students with hostel-related queries and daily concerns.',
                     'Support hostel administration and coordinate with the management team.',
-                    'Address student complaints and help track their progress.',
+                    'Help address student complaints and support smooth hostel operations.',
                     'Support attendance tracking and student coordination.',
                   ].map((point) => (
                     <li key={point} className="flex gap-3">
@@ -475,6 +477,7 @@ function App() {
                 ['Python Programming', 'Completed · August 2026'],
                 ['C Programming', 'Completed · November 2026'],
                 ['Android App Development', 'Ongoing · December 2026'],
+                ['Adobe University Hackathon 2026', 'Qualified for Round 2 · Brand Visibility case study'],
               ].map(([certificate, detail]) => (
                 <div
                   key={certificate}
