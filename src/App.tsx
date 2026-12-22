@@ -596,7 +596,7 @@ function App() {
                   </div>
                   <div className="mt-8 flex flex-wrap gap-3">
                     <a
-                      href="https://pet-care-management-24.onrender.com"
+                      href="https://pet-care-management-24.netlify.app"
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex h-11 items-center gap-2 rounded-lg bg-blue-600 px-4 text-sm font-semibold text-white transition hover:bg-blue-700"
