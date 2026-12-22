@@ -37,7 +37,7 @@ import {
 } from 'react-icons/si'
 
 const profilePhoto =
-  'https://avatars.githubusercontent.com/u/188304547?v=4'
+  '/ujjwal-sharma.jpg'
 const resumeUrl =
   'https://drive.google.com/file/d/1uR_jTS8FEjFb3MOEUG-N_K7EtecX89zf/view?usp=sharing'
 
@@ -55,22 +55,19 @@ const skillGroups = [
   {
     title: 'Web development',
     skills: [
+      [SiPython, 'Python'],
       [SiHtml5, 'HTML'],
       [SiCss, 'CSS'],
       [SiJavascript, 'JavaScript'],
-      [SiTypescript, 'TypeScript'],
-      [SiReact, 'React'],
-      [SiTailwindcss, 'Tailwind CSS'],
+      [SiC, 'C'],
+      [SiCplusplus, 'C++'],
     ],
   },
   {
     title: 'Backend & data',
     skills: [
-      [SiPython, 'Python'],
       [SiFlask, 'Flask'],
-      [SiNodedotjs, 'Node.js'],
-      [SiExpress, 'Express.js'],
-      [SiMongodb, 'MongoDB'],
+      [SiReact, 'React'],
       [SiSqlite, 'SQLite'],
       [SiMysql, 'MySQL'],
       [FiCode, 'Java'],
@@ -80,13 +77,10 @@ const skillGroups = [
     title: 'Professional toolkit',
     skills: [
       [SiGit, 'Git / GitHub'],
-      [SiFramer, 'Framer Motion'],
-      [SiC, 'C'],
-      [SiCplusplus, 'C++'],
       [FiBriefcase, 'MS Office'],
-      [FiBriefcase, 'Documentation'],
-      [FiBriefcase, 'Record keeping'],
-      [FiBriefcase, 'Team coordination'],
+      [FiBriefcase, 'Student coordination'],
+      [FiBriefcase, 'Attendance tracking'],
+      [FiBriefcase, 'Hostel operations'],
     ],
   },
 ]
@@ -354,7 +348,7 @@ function App() {
             <SectionHeading
               eyebrow="Skills"
               title="Tools I work with"
-              copy="A growing toolkit spanning web development, backend programming, databases, and AI-oriented problem solving."
+              copy="Programming, web development, database, framework, and student operations skills developed through academic work and practical projects."
             />
             <div className="grid gap-5 lg:grid-cols-3">
               {skillGroups.map((group, groupIndex) => (
@@ -469,7 +463,7 @@ function App() {
             />
             <motion.div {...fadeUp} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                ['Google Gemini Certification for Students (K12)', 'Google for Education · December 2025'],
+                ['Google Gemini Certification for Students (K12)', 'Google for Education · December 2025 · Expires December 2028'],
                 ['Web Development Course', 'MyCaptain · February 2025 Batch'],
                 ['Full Stack Development', 'Completed 8-week program · January 2026'],
                 ['Ethical Hacking', 'Completed · March 2025'],
@@ -477,7 +471,7 @@ function App() {
                 ['Python Programming', 'Completed · August 2026'],
                 ['C Programming', 'Completed · November 2026'],
                 ['Android App Development', 'Ongoing · December 2026'],
-                ['Adobe University Hackathon 2026', 'Qualified for Round 2 · Brand Visibility case study'],
+                ['Adobe University Hackathon 2026', 'Round 1 completed · Qualified for Round 2 · Brand Visibility'],
               ].map(([certificate, detail]) => (
                 <div
                   key={certificate}
